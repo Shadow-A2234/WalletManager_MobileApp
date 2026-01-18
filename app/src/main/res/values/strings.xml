@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <string-array name="tipe_transaksi">
+        <item>Pemasukan</item>
+        <item>Pengeluaran</item>
+    </string-array>
+
+    <string-array name="kategori_transaksi">
+        <item>Makan</item>
+        <item>Transport</item>
+        <item>Gaji</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
